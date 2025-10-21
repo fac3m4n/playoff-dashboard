@@ -1,5 +1,6 @@
 "use client";
 
+import { Button } from "@/components/ui/button";
 import { usePrivy } from "@privy-io/react-auth";
 
 export default function Home() {
@@ -8,8 +9,7 @@ export default function Home() {
   console.log("authenticated", authenticated);
   return (
     <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <button
-        className="bg-white text-brand-off-black mt-15 w-full max-w-md rounded-full px-4 py-2 hover:bg-gray-100 lg:px-8 lg:py-4 lg:text-xl"
+      <Button
         onClick={() => {
           login();
           setTimeout(() => {
@@ -20,15 +20,14 @@ export default function Home() {
         }}
       >
         Get started
-      </button>
-      <button
-        className="bg-white text-brand-off-black mt-15 w-full max-w-md rounded-full px-4 py-2 hover:bg-gray-100 lg:px-8 lg:py-4 lg:text-xl"
+      </Button>
+      <Button
         onClick={() => {
           logout();
         }}
       >
         Logout
-      </button>
+      </Button>
     </div>
   );
 }
